@@ -1,12 +1,13 @@
 1. Charity Navigator:
+***
+_**First Point of Contact:**_
 
-************************
-First Point of Contact:
-************************
 Name: Kevin Scally
+
 Email: kscally@charitynavigator.org
-************************
-Other Contacts:
-************************
+
+_**Other Contacts:**_
+
 Name:  Ben Horwitz
+
 Email: ben@charitynavigator.org
