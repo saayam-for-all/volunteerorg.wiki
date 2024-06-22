@@ -37,4 +37,5 @@ key: Stellate-Api-Token
 Value: stl8_0c83d84ca5692fce63cc171f00f6bdfce13e4bfc11775daa52b77d9c711e2c7a
 ![image](https://github.com/saayam-for-all/volunteerorg/assets/145872314/a58b34b9-e38e-4461-8cac-d9ae456ef2e5)
 
-
+step 3: Add the request body as shown below. select GraphQL
+![image](https://github.com/saayam-for-all/volunteerorg/assets/145872314/00590918-29d8-466f-bec1-468f9c84bd84)
