@@ -4,7 +4,7 @@ The volunteerorg service is responsible for fetching various charity organisatio
 # API endpoints:
 This service exposes the following 2 API endpoints:
 1. GET /volunteerorg/ping -> This is a health check endpoint that returns a 200 OK response if the service is up and running.
-2. GET /volunteerorg/?requestId={requestId} -> This endpoint fetches the charity data from the 3rd party APIs and returns the data in a json format:
+2. GET /volunteerorg/requestId -> This endpoint fetches the charity data from the 3rd party APIs and returns the data in a json format:
 
 # Stakeholders:
 The API wil be called by the volunteer to fetch the charity organisation data.
