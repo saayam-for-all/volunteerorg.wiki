@@ -2,7 +2,7 @@
 
 The Volunteer Org Service has two main responsibilities:
 
- 1. Gathering data on various charity organizations from the Aurora - PostgreSQL Database.
+ 1. Gathering data on various charity organizations from the Aurora - PostgreSQL Database(pre-populated by the Data ML Team).
 
  2. Fetching emergency contact information.
 
